@@ -11,4 +11,7 @@ Welcome to the pokerom-trader wiki!
   - Backup save
     - versioning
   - 1-sided trading - (created a new save file for a starter or something one off)
+  - remove source files from artifacts
+  - trade with red (all pokemon from generation)
+  - Bill's PC for swapping boxes and party members
 
